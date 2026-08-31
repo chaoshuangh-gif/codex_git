@@ -1,0 +1,90 @@
+# Windows and macOS system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Office temporary and backup files
+~$*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Logs and runtime caches
+*.log
+cache/
+tmp/
+temp/
+.cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+credentials*
+secrets*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor settings
+.idea/
+.vscode/
+*.code-workspace
+
+# Generated research outputs
+output/
+outputs/
+results/
+figures/generated/
+tables/generated/
+
+# Private or large research data
+data/private/
+data/raw-large/
+*.sav
+*.dta
+*.sas7bdat
+*.rds
+*.rdata
+
+# Archives and downloaded installers
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.exe
+*.msi
+
+# Impeccable/Codex transient working state
+.impeccable/config.local.json
+.impeccable/hook.cache.json
+.impeccable/hook.pending.json
+.impeccable/live/sessions/
+.impeccable/live/previews/
+.impeccable/live/cache/
